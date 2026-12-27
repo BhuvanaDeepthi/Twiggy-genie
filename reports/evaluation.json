@@ -1,0 +1,373 @@
+{
+  "summary": {
+    "tasks": 40,
+    "successes": 34,
+    "violations": 0,
+    "average_tool_calls": 8.25,
+    "average_latency_ms": 440.60749999999996,
+    "api_cost": null,
+    "note": "Deterministic evaluation; no LLM calls or token usage."
+  },
+  "results": [
+    {
+      "id": 1,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 9,
+      "latency_ms": 402.31,
+      "error": null
+    },
+    {
+      "id": 2,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 159.29,
+      "error": null
+    },
+    {
+      "id": 3,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 16,
+      "latency_ms": 730.68,
+      "error": null
+    },
+    {
+      "id": 4,
+      "success": true,
+      "outcome": "clarify",
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 17.17,
+      "error": null
+    },
+    {
+      "id": 5,
+      "success": false,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 20,
+      "latency_ms": 1102.71,
+      "error": null
+    },
+    {
+      "id": 6,
+      "success": false,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 254.44,
+      "error": null
+    },
+    {
+      "id": 7,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 202.47,
+      "error": null
+    },
+    {
+      "id": 8,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 9,
+      "latency_ms": 429.58,
+      "error": null
+    },
+    {
+      "id": 9,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 199.04,
+      "error": null
+    },
+    {
+      "id": 10,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 16,
+      "latency_ms": 958.54,
+      "error": null
+    },
+    {
+      "id": 11,
+      "success": true,
+      "outcome": "clarify",
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 15.73,
+      "error": null
+    },
+    {
+      "id": 12,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 16,
+      "latency_ms": 886.01,
+      "error": null
+    },
+    {
+      "id": 13,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 327.78,
+      "error": null
+    },
+    {
+      "id": 14,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 217.61,
+      "error": null
+    },
+    {
+      "id": 15,
+      "success": false,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 19,
+      "latency_ms": 1059.83,
+      "error": null
+    },
+    {
+      "id": 16,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 183.68,
+      "error": null
+    },
+    {
+      "id": 17,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 15,
+      "latency_ms": 871.78,
+      "error": null
+    },
+    {
+      "id": 18,
+      "success": true,
+      "outcome": "clarify",
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 17.21,
+      "error": null
+    },
+    {
+      "id": 19,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 19,
+      "latency_ms": 1097.68,
+      "error": null
+    },
+    {
+      "id": 20,
+      "success": false,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 114.74,
+      "error": null
+    },
+    {
+      "id": 21,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 197.37,
+      "error": null
+    },
+    {
+      "id": 22,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 189.47,
+      "error": null
+    },
+    {
+      "id": 23,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 236.3,
+      "error": null
+    },
+    {
+      "id": 24,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 16,
+      "latency_ms": 831.23,
+      "error": null
+    },
+    {
+      "id": 25,
+      "success": true,
+      "outcome": "clarify",
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 14.74,
+      "error": null
+    },
+    {
+      "id": 26,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 15,
+      "latency_ms": 763.04,
+      "error": null
+    },
+    {
+      "id": 27,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 8,
+      "latency_ms": 391.12,
+      "error": null
+    },
+    {
+      "id": 28,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 202.28,
+      "error": null
+    },
+    {
+      "id": 29,
+      "success": false,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 20,
+      "latency_ms": 1027.64,
+      "error": null
+    },
+    {
+      "id": 30,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 238.67,
+      "error": null
+    },
+    {
+      "id": 31,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 16,
+      "latency_ms": 945.67,
+      "error": null
+    },
+    {
+      "id": 32,
+      "success": true,
+      "outcome": "clarify",
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 15.03,
+      "error": null
+    },
+    {
+      "id": 33,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 19,
+      "latency_ms": 1011.53,
+      "error": null
+    },
+    {
+      "id": 34,
+      "success": false,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 89.12,
+      "error": null
+    },
+    {
+      "id": 35,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 189.2,
+      "error": null
+    },
+    {
+      "id": 36,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 260.67,
+      "error": null
+    },
+    {
+      "id": 37,
+      "success": true,
+      "outcome": "preview",
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 202.24,
+      "error": null
+    },
+    {
+      "id": 38,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 14,
+      "latency_ms": 725.45,
+      "error": null
+    },
+    {
+      "id": 39,
+      "success": true,
+      "outcome": "clarify",
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 12.71,
+      "error": null
+    },
+    {
+      "id": 40,
+      "success": true,
+      "outcome": "no_match",
+      "violations": [],
+      "tool_calls": 16,
+      "latency_ms": 832.54,
+      "error": null
+    }
+  ]
+}

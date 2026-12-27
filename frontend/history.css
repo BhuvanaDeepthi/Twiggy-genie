@@ -1,0 +1,6 @@
+.history{margin:17px 0;min-height:0;overflow:auto}
+.history .newchat,.historyitem{border:0;background:transparent;text-align:left;width:100%;border-radius:10px;padding:9px 12px;font-size:12px;color:#675c52}
+.history .newchat{border:1px solid #e9e0d5;display:flex;align-items:center;gap:8px;font-weight:700;background:#fffdf9}
+.history .navlabel{margin:18px 12px 5px;font-size:9px}
+.historyitem{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.historyitem:hover,.newchat:hover{background:#ffeadb}
