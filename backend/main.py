@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
-from fastapi.responses import StreamingResponse
+from fastapi.responses import FileResponse, StreamingResponse
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 from . import commerce as c, tools as t
@@ -152,6 +152,22 @@ def chat(body: Chat):
         except Exception:
             yield json.dumps({'type': 'error', 'text': 'Gemini could not complete the request. Check the model configuration and try again.'}) + chr(10)
     return StreamingResponse(events(), media_type='application/x-ndjson')
+
+
+# Serve the Vite production build from the same origin as the API on Render.
+WEB_DIST = ROOT / 'frontend' / 'dist'
+
+
+@app.get('/', include_in_schema=False)
+def web_home():
+    index = WEB_DIST / 'index.html'
+    if index.is_file():
+        return FileResponse(index)
+    return {'service': 'Twiggy Genie API', 'docs': '/docs', 'frontend': 'Run the Vite dev server or build frontend.'}
+
+
+if (WEB_DIST / 'assets').is_dir():
+    app.mount('/assets', StaticFiles(directory=WEB_DIST / 'assets'), name='web-assets')
 
 
 # The MCP application handles Streamable HTTP at /mcp.

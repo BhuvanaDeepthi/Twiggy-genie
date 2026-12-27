@@ -31,6 +31,24 @@ npm run dev
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173). The API documentation is at [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs). The API also seeds the catalog on startup, so the separate seed command is optional.
 
+## Deploy on Render
+
+Create a Python Web Service from this repository with the root directory left blank.
+
+Build command
+
+```bash
+pip install -r requirements.txt && cd frontend && npm ci && npm run build
+```
+
+Start command
+
+```bash
+uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+```
+
+Set GEMINI_API_KEY and GEMINI_MODEL in the Render environment. The web interface is served at /, API documentation at /docs, and MCP at /mcp. The SQLite database is local to the service instance and may be lost on redeploy. The app currently has a shared local profile and cart, so it is suitable only for a limited demonstration.
+
 ## Configuration
 
 Edit `.env` in the project root. `GEMINI_API_KEY` enables the chat assistant. Without it, browsing and ordering remain available and chat displays a configuration message. `GEMINI_MODEL` selects the model and defaults to `gemini-3.5-flash-lite`. `ORDER_STAGE_SECONDS` controls the simulated time between delivery stages and defaults to 30. Set `TWIGGY_DB` in the process environment to use a different SQLite file.
